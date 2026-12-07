@@ -40,3 +40,4 @@ blpapi-expert.skill.v*-backup
 # Local-only project config. Points into a confidential personal vault,
 # so it must never be published to the public repo.
 /CLAUDE.md
+/AGENTS.md
